@@ -14,16 +14,20 @@ My focus is IT security and systems engineering: how networks and systems are bu
 - Finding insecure configurations and explaining the risk behind them
 - Defensive and offensive security, because good defense starts with knowing the attack
 - Safe handling of credentials, host keys and sensitive data
+- Web security testing with Caido and practice on CTF challenges
 
 **Networks and infrastructure**
 
 - Configuring and hardening Cisco IOS and IOS XE devices
 - Secure remote access with SSH, access lists and proper authentication
+- Quality of Service (QoS) on Cisco networks
+- Virtualized servers with Proxmox, Linux and Docker
 - Configuration backups and change tracking
 
 **Systems and software engineering**
 
 - Command-line and desktop software in Rust
+- Scripts and applications in Python, Java and C/C++
 - Windows applications with Tauri, Svelte and TypeScript
 - Automated tests and builds with GitHub Actions
 
@@ -54,7 +58,10 @@ A Windows companion for League of Legends that follows a match from champion sel
 
 | | |
 |:--|:--|
-| **Languages** | Rust, TypeScript, JavaScript, HTML, CSS |
-| **Networking** | Cisco IOS, Cisco IOS XE, SSH, SNMP |
-| **Desktop and data** | Tauri, Svelte, SQLite |
-| **Workflow** | Git, GitHub Actions, PowerShell |
+| **Languages** | Rust, Python, Java, C/C++, TypeScript, JavaScript |
+| **Scripting and web** | Bash, PowerShell, HTML, CSS, Svelte |
+| **Security** | Caido, CTF challenges, configuration audits |
+| **Networking** | Cisco IOS, Cisco IOS XE, QoS, SSH, SNMP |
+| **Infrastructure** | Linux, Proxmox, Docker, virtual machines |
+| **Desktop and data** | Tauri, SQLite |
+| **Workflow** | Git, GitHub Actions |
