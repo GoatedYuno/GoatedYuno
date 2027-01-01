@@ -5,9 +5,9 @@
   </picture>
 </p>
 
-I want to know how networks and systems are built, where they are vulnerable and how to secure them. I learn that by writing my own tools, mostly in Rust.
+I focus on IT security and systems engineering: analysing how networks and systems work, identifying their weaknesses and securing them. I develop my own tools for this, mainly in Rust.
 
-On the network side I configure and harden Cisco devices, including OSPF, QoS and SSH access. For web security I practise on CTF challenges with Burp Suite and Caido.
+My areas of interest are network infrastructure, system administration and web application security. I build practical experience through lab environments, CTF challenges and personal projects.
 
 ## Tech stack
 
@@ -35,12 +35,3 @@ On the network side I configure and harden Cisco devices, including OSPF, QoS an
 ![Kali Linux](https://img.shields.io/badge/Kali%20Linux-367BF0?style=for-the-badge&logo=kalilinux&logoColor=white)
 ![Burp Suite](https://img.shields.io/badge/Burp%20Suite-FF6633?style=for-the-badge&logo=burpsuite&logoColor=white)
 ![Caido](https://img.shields.io/badge/Caido-1E1E2E?style=for-the-badge)
-
-## Activity
-
-<p>
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/activity-dark.svg">
-    <img src="assets/activity-light.svg" width="100%" alt="Graph of my GitHub activity in the last 12 months: commits, repositories, pull requests and issues">
-  </picture>
-</p>
