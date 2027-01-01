@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" role="img" aria-label="GoatedYuno. IT security, networks and systems.">
+  <rect x="1" y="1" width="1198" height="298" rx="12" fill="#0d1117" stroke="#30363d" stroke-width="2"/>
+  <g font-family="'Segoe UI', -apple-system, 'Helvetica Neue', Arial, sans-serif">
+    <text x="56" y="143" font-size="66" font-weight="700" letter-spacing="-2" fill="#f0f6fc">GoatedYuno</text>
+    <text x="58" y="194" font-size="27" fill="#9198a1">IT security, networks and systems</text>
+  </g>
+  <line x1="650" y1="48" x2="650" y2="252" stroke="#30363d" stroke-width="2"/>
+  <rect x="682" y="129" width="470" height="42" rx="4" fill="#3c1618"/>
+  <rect x="682" y="175" width="470" height="42" rx="4" fill="#12301c"/>
+  <g font-family="Consolas, 'SF Mono', Menlo, 'Liberation Mono', monospace" font-size="25" xml:space="preserve">
+    <text x="698" y="111" fill="#9198a1">  line vty 0 4</text>
+    <text x="698" y="158" fill="#ff9492">-  transport input telnet</text>
+    <text x="698" y="204" fill="#56d364">+  transport input ssh</text>
+  </g>
+</svg>
